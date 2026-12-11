@@ -79,7 +79,7 @@
   "overrides": {
     "axios": ">=1.15.0",
     "follow-redirects": ">=1.15.11",
-    "tldts": "7.6.6",
-    "tldts-core": "7.6.6"
+    "tldts": "7.6.7",
+    "tldts-core": "7.6.7"
   }
 }
